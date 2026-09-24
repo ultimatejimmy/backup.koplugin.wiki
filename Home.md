@@ -14,7 +14,7 @@ Whether you are switching to a new device, protecting your custom fonts and read
 - [[4.-Language-Support|4. Language Support]] — Automatic language detection across 18 supported languages.
 - [[5.-Troubleshooting|5. Troubleshooting]] — Common questions and easy fixes.
 - [[6.-Settings|6. Settings]] — Detailed settings guide for backup folders, file formats, retention limits, and migration options.
-- [[7.-Beam-Transfer|7. Beam Wireless Transfer]] — How to transfer backups between devices wirelessly using quick 6-character codes.
+- [[7.-Beam-Transfer|7. Beam Transfer]] — How to transfer backups between devices wirelessly using quick 6-character codes.
 
 ---
 
