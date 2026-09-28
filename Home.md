@@ -8,7 +8,7 @@ Whether you are switching to a new device, protecting your custom fonts and read
 
 ## Documentation Index
 
-- [[1.-Installation|1. Installation]] — How to install the plugin on Kobo, Kindle, Android, and Desktop e-readers.
+- [[1.-Installation|1. Installation]] — How to install via Storefront or manually on Kobo, Kindle, Android, and Desktop e-readers.
 - [[2.-Usage|2. Usage]] — Step-by-step guide to creating backups, choosing components, and restoring your settings.
 - [[3.-Management|3. Management]] — Managing saved backups, checking archive contents, and using the "Undo Last Restore" safety net.
 - [[4.-Language-Support|4. Language Support]] — Automatic language detection across 18 supported languages.
