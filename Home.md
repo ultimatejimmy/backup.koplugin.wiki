@@ -25,3 +25,9 @@ Whether you are switching to a new device, protecting your custom fonts and read
 1. **Back Up in Seconds**: Tap **Create Backup** in the menu, pick what you want to save (settings, plugins, custom fonts, reading progress, and book files), and save your archive. Your component selections are remembered automatically.
 2. **Move to a New Device**: Transfer your backup file—or use **Beam to Device** to send it wirelessly over WiFi with a 6-character code (or sync via Cloud Storage).
 3. **Restore with Peace of Mind**: Restoring automatically adjusts screen settings for your new device model, extracts books directly without filling storage, and creates a safety snapshot so you can undo changes at any time.
+
+<p align="center">
+  <img src="images/menu-main.png" alt="Device Backup & Restore main menu" width="280" />
+  &nbsp;&nbsp;
+  <img src="images/create-backup.png" alt="Create Backup dialog" width="280" />
+</p>
